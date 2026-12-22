@@ -20,7 +20,8 @@ if a==12:
      print("EVEN")
 
 else:
-     print("ODD")
+     
+      print("ODD")
 
 
 ## Output
