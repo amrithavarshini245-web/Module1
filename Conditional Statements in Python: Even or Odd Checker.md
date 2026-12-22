@@ -13,8 +13,10 @@ To write a Python program to check whether the given number is **even** or **odd
 
 ## 🧾 Program
 a=int(input())
+
 if a==12:
     print("EVEN")
+
 else:
     print("ODD")
 
