@@ -1,7 +1,7 @@
 # Datatypes-Character Literal in Python
 
 ## 🎯 Aim
-To write a Python program that prints the characters `'T'` and `'a'` using character literals.
+To Write a python program to print 'S' and 'k' using character literal
 
 ## 🧠 Algorithm
 1. Print the character `'T'`.
@@ -12,3 +12,20 @@ To write a Python program that prints the characters `'T'` and `'a'` using chara
 ## Output
 
 ## Result
+🎯 Aim
+To Write a python program to print 'S' and 'k' using character literal.
+
+🧠 Algorithm
+Print the character 'S'.
+Print the character 'k'.
+🧾 Program
+a="S"
+b="k"
+print(a)
+print(b)
+
+Output
+image
+
+Result
+This program to print 'S' and 'k' using character literal is successfully executed.
