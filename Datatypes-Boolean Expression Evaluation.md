@@ -1,21 +1,36 @@
 
 # Ex 1:Datatypes-Boolean Expression Evaluation in Python
 
-## 🎯 Aim
-To write a Python program that evaluates and prints the results of boolean and arithmetic expressions involving `True` and `False`.
+## 🎯 Aim 
+To write a Correct the python program to compare the characters 'a' and 'b' and print the result as True or false.
+
 
 ## 🧠 Algorithm
-1. Set variable `a` to the result of the expression `0 == True`.
-2. Set variable `b` to the result of the expression `False == False`.
-3. Set variable `c` to the result of the expression `True + True`.
-4. Set variable `d` to the result of the expression `False + 9`.
-5. Print the value of `a` with the label "a is".
-6. Print the value of `b` with the label "b is".
-7. Print the value of `c` with the label "c:".
-8. Print the value of `d` with the label "d:".
+1.Start the program.
 
+2.Store the character 'a' in a variable (say, char1).
+
+3.Store the character 'b' in another variable (say, char2).
+
+4.Compare whether char1 is equal to char2 using the == operator.
+
+5.Print the result (it will be True if they are the same, otherwise False).
+
+6.End the program.
 ## 💻 Program
-Add Code here
+
+str_1=input()
+
+str_2=input()
+
+print(str_1 < str_2)
+
+print(str_1 > str_2)
+
 
 ## Output
+<img width="583" height="237" alt="438280200-029f2d14-4c72-4706-a674-3e2718327a98" src="https://github.com/user-attachments/assets/093d0ea0-447a-49ee-afd6-0e0f6b4150fa" />
+
 ## Result
+python program to compare the characters 'a' and 'b' and print the result as True or false is successfully executed.
+
