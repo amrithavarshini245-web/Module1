@@ -16,11 +16,11 @@ a=int(input())
 
 if a==12:
     
-   print("EVEN")
+    print("EVEN")
 
 else:
     
-   print("ODD")
+    print("ODD")
 
 
 ## Output
